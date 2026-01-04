@@ -1,0 +1,359 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: white;
+  color: black;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Styles */
+.header {
+  width: 100%;
+  background-color:#053c5e;
+  color: white;
+  padding: 1.5rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header h1 {
+  text-align: center;
+  font-size: clamp(1.8rem, 5vw, 3rem); /* Responsive font size */
+  padding: 0 1rem;
+  margin-top:20px;
+}
+
+
+.nav {
+  width: 100%;;
+  padding: 1rem 0;
+  margin-top:20px;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0 1rem;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.nav a:hover {
+  background-color: white;
+  color: black;
+  font-size:24px;
+ 
+}
+
+.about {
+  width: 100%;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+}
+
+.about h2 {
+  text-align: center;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  padding: 1rem 0 2rem;
+  margin-top:50px;
+  color: #053c5e;
+}
+
+.about-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+  }
+}
+
+.about-text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .about-text {
+    width: 50%;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+.about-text p {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.about .btn-download {
+  width: 70%;
+  max-width: 300px;
+  color: white;
+  background-color: #053c5e;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 25px;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  transition: all 0.3s ease;
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  margin: 1rem 0;
+  border:2px solid white;
+}
+.about .btn-download a {
+  color:white;;
+  text-decoration:none;
+}
+
+.about-image-container {
+  width: 100%;
+  max-width: 250px;
+  padding: 1rem;
+}
+
+.about img {
+  width: 50%;
+  height: auto;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+/* Skills Section */
+.skills {
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+.skills h2 {
+  text-align: center;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  padding: 1rem 0;
+  color:#053c5e;
+}
+
+.skills-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.skills-list {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.skills-list li {
+  width: calc(50% - 1rem);
+  max-width: 200px;
+  text-align: center;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  padding: 1rem 0.5rem;
+  background-color: #053c5e;
+  color: white;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+@media (min-width: 600px) {
+  .skills-list li {
+    width: calc(33.333% - 1rem);
+  }
+}
+
+@media (min-width: 900px) {
+  .skills-list li {
+    width: calc(20% - 1rem);
+  }
+}
+
+.skills-list li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Projects Section */
+.projects {
+  width: 100%;
+  padding: 2rem 1rem;
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  padding: 1rem 0;
+  color:#053c5e;
+}
+
+.projects-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.project-card {
+  width: 100%;
+  max-width: 350px;
+  background-color: white;
+  color: #053c5e;
+  border-radius: 10px;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  padding: 1.5rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Contact Section */
+.contact{
+  width:100%;
+  display:flex;
+  justify-content: center;
+  margin-top:40px;
+  margin-bottom:40px;
+}
+
+.contact-container {
+
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+ 
+}
+
+.contact-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #053c5e;
+  font-size: 28px;
+}
+
+.contact-form .form-group {
+  margin-bottom: 20px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #4a90e2;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.contact-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.submit-btn {
+  background-color: #053c5e;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 100%;
+  font-weight: 600;
+}
+
+.submit-btn:hover {
+  background-color: #3a7bc8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .contact-container {
+      padding: 20px;
+  }
+  
+  .contact-title {
+      font-size: 24px;
+  }
+}
+
+
+/* Footer */
+footer {
+  width: 100%;
+  background-color: #053c5e;
+  color: white;
+  text-align: center;
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+footer p {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+}
